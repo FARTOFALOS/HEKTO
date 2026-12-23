@@ -1,0 +1,9 @@
+# Запись, распознавание, контекст. Ставится в отдельное окружение на диске с данными, а не в общий Python.
+numpy==2.5.5
+onnxruntime==1.32.0
+onnx-asr==0.13.0
+PyAudioWPatch==0.2.12.9
+livekit==1.4.0
+soundfile==0.14.0
+tzdata
+pytest==9.2.0
