@@ -1,0 +1,23 @@
+# Репозиторий публичный. Личное сюда не попадает, даже если файл положили по ошибке.
+*.wav
+*.flac
+*.opus
+*.ogg
+*.mp3
+*.m4a
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.jsonl
+*.log
+.env
+data/
+venv/
+.venv/
+__pycache__/
